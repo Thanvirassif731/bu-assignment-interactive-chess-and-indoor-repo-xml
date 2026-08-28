@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<arena7_repository>
+    <metadata>
+        <title>Arena7 Indoor Games Strategy Hub</title>
+        <version>1.0</version>
+        <last_updated>2026-08-28</last_updated>
+    </metadata>
+    <strategies>
+        <strategy id="strat-001">
+            <game>Chess</game>
+            <name>The Sicilian Defense (Najdorf Variation)</name>
+            <category>Opening</category>
+            <difficulty>Advanced</difficulty>
+            <notation>1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6</notation>
+            <description>A sharp, highly combative counter-attacking system against White's 1.e4. The 5...a6 move prevents knight incursions to b5 and prepares Black's queenside expansion with ...b5.</description>
+            <key_principle>Asymmetrical pawn structures offering Black rich counterplay on the half-open c-file.</key_principle>
+            <icon>♟️</icon>
+        </strategy>
+
+        <strategy id="strat-002">
+            <game>Table Tennis</game>
+            <name>Reverse Pendulum Serve with Heavy Backspin</name>
+            <category>Service &amp; Spin Control</category>
+            <difficulty>Intermediate</difficulty>
+            <notation>Wrist cocked inward -> rapid forearm flick outward</notation>
+            <description>Delivers an unexpected reverse sidespin and heavy backspin trajectory that bends sharply away from right-handed opponents, inducing weak push returns.</description>
+            <key_principle>Concealing racquet angle contact point to disguise sidespin direction until table contact.</key_principle>
+            <icon>🏓</icon>
+        </strategy>
+
+        <strategy id="strat-003">
+            <game>Chess</game>
+            <name>The Queen's Gambit Declined</name>
+            <category>Opening</category>
+            <difficulty>Beginner</difficulty>
+            <notation>1.d4 d5 2.c4 e6</notation>
+            <description>One of the most classical and rock-solid defensive setups in chess history. Black maintains a firm grip on the central d5-square without surrendering pawn structure integrity.</description>
+            <key_principle>Establishing a fortified central bastion before undertaking kingside defense.</key_principle>
+            <icon>👑</icon>
+        </strategy>
+
+        <strategy id="strat-004">
+            <game>Carrom</game>
+            <name>Double Coin Rebound Cut-Shot</name>
+            <category>Precision Geometry</category>
+            <difficulty>Advanced</difficulty>
+            <notation>Striker at 45° base line -> Cushion contact -> Pocket</notation>
+            <description>An advanced bank shot where the striker hits the wooden frame cushion at a calculated angle to deflect and cut an obstructed carrom-man straight into the corner pocket.</description>
+            <key_principle>Applying equal incident and reflection angle mechanics with micro-backspin on striker.</key_principle>
+            <icon>🎯</icon>
+        </strategy>
+
+        <strategy id="strat-005">
+            <game>8-Ball Pool</game>
+            <name>Center-Table Safety Snooker Escape</name>
+            <category>Positional Play</category>
+            <difficulty>Intermediate</difficulty>
+            <notation>Soft top-spin rail-first carom</notation>
+            <description>A tactical safety shot executed when no clear pot is viable. It intentionally drives the cue ball behind opposing clusters, freezing the adversary into a foul situation.</description>
+            <key_principle>Prioritizing table denial and cue ball distance over risky offensive pots.</key_principle>
+            <icon>🎱</icon>
+        </strategy>
+
+        <strategy id="strat-006">
+            <game>Scrabble</game>
+            <name>Parallel Word Stacking (Hook Strategy)</name>
+            <category>Tile Economics</category>
+            <difficulty>Beginner</difficulty>
+            <notation>Forming 2-letter crosswords along premium squares</notation>
+            <description>Maximizes points per tile by placing a word directly parallel to an existing word, forming multiple valid two-letter words in a single turn across Triple Letter/Word squares.</description>
+            <key_principle>Multiplicative board evaluation via small connecting hooks (e.g., 'QI', 'ZA', 'AX').</key_principle>
+            <icon>🔠</icon>
+        </strategy>
+    </strategies>
+</arena7_repository>

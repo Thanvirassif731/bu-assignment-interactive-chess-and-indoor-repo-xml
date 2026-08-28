@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arena7 - Interactive Chess & Indoor Games Strategy Repository. Explore openings, master serves, and tactical maneuvers dynamically loaded from XML.">
+    <title>Arena7 — Indoor Games & Chess Strategy Repository</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header & Navigation -->
+    <header class="app-header">
+        <div class="header-container">
+            <div class="brand">
+                <div class="brand-logo">⚔️</div>
+                <div class="brand-info">
+                    <h1 class="brand-title">Arena<span>7</span></h1>
+                    <p class="brand-tagline">Tactical Strategy Knowledgebase</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <span class="pulse-dot"></span>
+                <span class="badge-text" id="status-badge">Parsing XML Database</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="app-main">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="hero-pill">Structured Client-Side XML Engine</span>
+                <h2 class="hero-heading">Master Every Move.<br><span class="gradient-text">Dominate the Board.</span></h2>
+                <p class="hero-subtext">
+                    Explore high-percentage opening lines, trick serves, and spatial mechanics across premier indoor games. Dynamic data fetched via client-side XML DOM parsing.
+                </p>
+            </div>
+        </section>
+
+        <!-- Controls Section: Search & Category Filters -->
+        <section class="controls-section">
+            <div class="search-bar-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="strategy-search" placeholder="Search tactics, moves, or game names..." autocomplete="off">
+            </div>
+            <div class="filters-wrapper" id="filter-buttons">
+                <button class="filter-btn active" data-game="all">All Games</button>
+                <button class="filter-btn" data-game="Chess">Chess</button>
+                <button class="filter-btn" data-game="Table Tennis">Table Tennis</button>
+                <button class="filter-btn" data-game="Carrom">Carrom</button>
+                <button class="filter-btn" data-game="8-Ball Pool">8-Ball Pool</button>
+                <button class="filter-btn" data-game="Scrabble">Scrabble</button>
+            </div>
+        </section>
+
+        <!-- Dynamic Content Display Container -->
+        <section class="repository-section">
+            <!-- Loading Indicator -->
+            <div id="loader" class="loader-container">
+                <div class="spinner"></div>
+                <p>Fetching &amp; Parsing <code>data.xml</code> via XMLHttpRequest...</p>
+            </div>
+
+            <!-- Error State Box -->
+            <div id="error-box" class="error-box" style="display: none;">
+                <div class="error-icon">⚠️</div>
+                <h3 class="error-title">XML Fetch / Parse Failure</h3>
+                <p id="error-message" class="error-desc">Unable to retrieve or deserialize data.xml.</p>
+                <button id="retry-btn" class="retry-btn">Retry Connection</button>
+            </div>
+
+            <!-- Grid of Parsed Strategies -->
+            <div id="strategy-grid" class="strategy-grid" style="display: none;"></div>
+
+            <!-- Empty Results State -->
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <span class="empty-icon">♟️</span>
+                <h3>No Matching Tactics Found</h3>
+                <p>Try modifying your search query or selecting another game category.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Strategy Detail Modal -->
+    <div id="strategy-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-icon" id="m-icon">🎯</span>
+                <div>
+                    <span class="modal-game" id="m-game">Game</span>
+                    <h3 class="modal-title" id="m-name">Strategy Title</h3>
+                </div>
+            </div>
+            <div class="modal-tags">
+                <span class="tag tag-diff" id="m-diff">Advanced</span>
+                <span class="tag tag-cat" id="m-cat">Opening</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-field">
+                    <h4>Move / Execution Notation:</h4>
+                    <pre class="notation-block" id="m-notation"></pre>
+                </div>
+                <div class="modal-field">
+                    <h4>Description &amp; Mechanics:</h4>
+                    <p id="m-desc"></p>
+                </div>
+                <div class="modal-field">
+                    <h4>Key Tactical Principle:</h4>
+                    <p class="principle-box" id="m-principle"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 <strong>Arena7 Strategy Hub</strong>. Single-Page Architecture Powered by Vanilla JS &amp; Native XML DOMParser.</p>
+            <p class="footer-sub">Academic Demonstrator Project for Client-Side Asynchronous Markup Processing.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
