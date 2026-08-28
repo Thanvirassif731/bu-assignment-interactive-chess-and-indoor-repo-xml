@@ -1,16 +1,16 @@
-# ⚔️ Arena7 — Interactive Chess & Indoor Games Strategy Repository
+# Arena7 — Interactive Chess & Indoor Games Strategy Repository
 
 > A lightweight, framework-free single-page web application that dynamically parses and renders game openings, tactics, and strategies directly from an XML data source using client-side JavaScript.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **Arena7** is an interactive strategy knowledgebase covering a range of indoor sports and tactical board games (Chess, Table Tennis, Carrom, 8-Ball Pool, and Scrabble). The application demonstrates the core principles of client-side web development and asynchronous data ingestion by decoupling the data tier (`data.xml`), semantic document structure (`index.html`), modern glassmorphic presentation (`styles.css`), and dynamic client logic (`script.js`).
 
 ---
 
-## ✨ Features
+## Features
 
 - **Asynchronous XML Data Engine**: Dynamically fetches and deserializes `data.xml` using `XMLHttpRequest` with automatic `DOMParser` fallback and `<parsererror>` detection.
 - **Real-Time Interactive Search**: Filter game strategies instantaneously by name, move notation, or tactical descriptions.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer            | Technology                           | Purpose                                                                                             |
 | :--------------- | :----------------------------------- | :-------------------------------------------------------------------------------------------------- |
@@ -33,7 +33,7 @@
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```plaintext
 bu-clg-assignment/
@@ -46,7 +46,7 @@ bu-clg-assignment/
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 Because the application makes an asynchronous `XMLHttpRequest`/`Fetch` call to `data.xml`, modern browsers enforce **CORS / Same-Origin restrictions** when opening HTML files directly via the `file://` protocol. Running the project through a local development server is recommended.
 
@@ -75,7 +75,7 @@ npx serve .
 
 ---
 
-## 📑 XML Data Structure
+## XML Data Structure
 
 The `data.xml` file follows a structured schema:
 
@@ -103,7 +103,7 @@ The `data.xml` file follows a structured schema:
 
 ---
 
-## 🎓 Academic Summary
+## Academic Summary
 
 This project was built to illustrate the complete client-side data lifecycle:
 
@@ -114,7 +114,7 @@ This project was built to illustrate the complete client-side data lifecycle:
 
 ---
 
-## 📜 License
+## License
 
 Academic & Educational Project — Free to use, adapt, and build upon.
 
